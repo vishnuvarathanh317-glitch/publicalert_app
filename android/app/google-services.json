@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "479885887043",
+    "project_id": "nexus-645eb",
+    "storage_bucket": "nexus-645eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479885887043:android:e988a3f003498daeda36f6",
+        "android_client_info": {
+          "package_name": "com.example.driver_app1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7xqc4ZyOvy9zoRx4oX-2u_bdHqXElEN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479885887043:android:d4fd4d01b4c17e8fda36f6",
+        "android_client_info": {
+          "package_name": "com.example.public_app1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7xqc4ZyOvy9zoRx4oX-2u_bdHqXElEN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
